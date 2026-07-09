@@ -1,0 +1,214 @@
+body 
+{
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+box-sizing: border-box;    
+}
+#header 
+{
+width: 90%;
+height: auto;
+margin: auto;
+display: flex;
+flex-wrap: nowrap;    
+}
+.left-header 
+{
+width: 50%;
+height: auto;
+margin: 5px;
+background-color: chartreuse;
+padding: 25px;
+}
+.right-header
+{
+width: 50%;
+height: auto;
+margin: 5px;
+background-color: chartreuse;
+padding: 25px;
+}
+#banner
+{
+width: 90%;
+height: 250px;
+background-color: coral;
+margin-left: 5%;
+margin-top: 3%;    
+}
+#content
+{
+width: 90%;
+height: auto;
+margin: auto;
+margin-top: 3%;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;    
+}
+.content-app1
+{
+width: 30%;
+height: 100px;
+margin: auto;
+padding: 10px;
+background-color: blue;
+margin: 5px;    
+}
+
+.content-app2
+{
+width: 22%;
+height: 100px;
+margin: auto;
+padding: 10px;
+background-color: lightgray;
+margin: 5px;    
+}
+
+/* mobile device */
+@media only screen and (min-width:320px) and (max-width:480px)
+{
+body 
+{
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+box-sizing: border-box;    
+}
+#header 
+{
+width: 90%;
+height: auto;
+margin: auto;
+display: flex;
+flex-wrap: wrap;    
+}
+.left-header 
+{
+width: 100%;
+height: auto;
+margin: 5px;
+background-color: chartreuse;
+padding: 25px;
+}
+.right-header
+{
+width: 100%;
+height: auto;
+margin: 5px;
+background-color: chartreuse;
+padding: 25px;
+}
+#banner
+{
+width: 90%;
+height: 250px;
+background-color: coral;
+margin-left: 5%;
+margin-top: 3%;    
+}
+#content
+{
+width: 90%;
+height: auto;
+margin: auto;
+margin-top: 3%;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;    
+}
+.content-app1
+{
+width: 100%;
+height: 100px;
+margin: auto;
+padding: 10px;
+background-color: blue;
+margin: 5px;    
+}
+
+.content-app2
+{
+width: 100%;
+height: 100px;
+margin: auto;
+padding: 10px;
+background-color: lightgray;
+margin: 5px;    
+}
+} 
+
+/* tablet device */
+@media only screen and (min-width:481px) and (max-width:768px)
+{
+body 
+{
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+box-sizing: border-box;    
+}
+#header 
+{
+width: 90%;
+height: auto;
+margin: auto;
+display: flex;
+flex-wrap: wrap;    
+}
+.left-header 
+{
+width: 100%;
+height: auto;
+margin: 5px;
+background-color: chartreuse;
+padding: 25px;
+}
+.right-header
+{
+width: 100%;
+height: auto;
+margin: 5px;
+background-color: chartreuse;
+padding: 25px;
+}
+#banner
+{
+width: 90%;
+height: 250px;
+background-color: coral;
+margin-left: 5%;
+margin-top: 3%;    
+}
+#content
+{
+width: 90%;
+height: auto;
+margin: auto;
+margin-top: 3%;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;    
+}
+.content-app1
+{
+width: 100%;
+height: 100px;
+margin: auto;
+padding: 10px;
+background-color: blue;
+margin: 5px;    
+}
+
+.content-app2
+{
+width: 44%;
+height: 100px;
+margin: auto;
+padding: 10px;
+background-color: lightgray;
+margin: 5px;    
+}    
+} 
